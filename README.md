@@ -9,3 +9,4 @@ Static Privacy Policy pages for Google Play applications, configured for deploym
 - `/daily-sunnah` — Daily Sunnah Privacy Policy (`id.kasirq.dailysunnah`)
 - `/mahjong-zen` — Mahjong Zen Privacy Policy (`id.binarydev.mahjongzen`)
 - `/kuis-anak` — Kuis Anak Privacy Policy (`id.co.binarydev.kuisanak`)
+- `/cuciku` — CuciKu - Kasir Laundry Privacy Policy (`id.co.binarydev.cuciku`)
